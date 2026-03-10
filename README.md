@@ -56,6 +56,4 @@ http://localhost:3000
 
 Lohitha Emmadisetty  
 GitHub: https://github.com/lohitha-25
-Lohitha Emmadisetty
 
-GitHub: https://github.com/lohitha-25
